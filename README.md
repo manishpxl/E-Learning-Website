@@ -1,48 +1,45 @@
-# 📚 Tech Sphere: E-Learning Website
+# Tech Sphere · E-Learning Website
 
-![E-Learning Website](preview.png)
+[Live demo](https://e-learning-tech-sphere.netlify.app/) · [Course catalog](https://e-learning-tech-sphere.netlify.app/courses.html) · [Sample course](https://e-learning-tech-sphere.netlify.app/single.html)
 
-Welcome to **Tech Sphere**, an e-learning platform crafted to deliver a seamless and interactive learning experience. Built with **HTML5**, **CSS3**, **Bootstrap 5**, and **JavaScript**, this project is designed to be both user-friendly and responsive.
+Tech Sphere is a responsive frontend for browsing courses and exploring a syllabus. It uses HTML, CSS, Bootstrap 5 and JavaScript. You can explore the site without an account.
 
-## 🌟 Features
+[![Tech Sphere homepage](preview.png)](https://e-learning-tech-sphere.netlify.app/)
 
-- **Responsive Design**: Ensures a smooth experience across all devices using Bootstrap 5.
-- **Course Catalog**: Offers structured and detailed descriptions for each course.
-- **Interactive Lessons**: Provides engaging and dynamic educational content.
-- **User Registration and Login**: Facilitates a personalized learning journey.
-- **User Authentication**: Secures user information for a safe learning environment.
-- **Instructor Application**: Allows educators to apply and contribute.
-- **Contact Us**: Offers an easy way for users to get in touch for support or queries.
+## Try the student experience
 
-## 🚀 Getting Started
+1. Open **Courses** and select **HTML Course for Beginners**.
+2. Expand **Elements and Structure** or **Tables** to see the lesson topics.
+3. Resize the browser to phone width and try the navigation menu.
 
-### Prerequisites
+The login and signup screens are interface examples. This repository does not include an authentication server or store student accounts. Use sample data only. The contact form connects to an external service.
 
-Before you begin, ensure you have the following:
+## Run locally
 
-- A modern web browser (e.g., Chrome, Firefox, Safari)
-- A code editor (e.g., Visual Studio Code, Sublime Text)
+Clone the repository and serve the files with Python 3. No package install or build step is required.
 
-### Installation
+```sh
+git clone https://github.com/manishpxl/E-Learning-Website.git
+cd E-Learning-Website
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/manishpxl/E-Learning-Website
+Open [127.0.0.1:8000](http://127.0.0.1:8000/). On Windows, use `py -m http.server 8000 --bind 127.0.0.1` if Python is installed through the Windows launcher. Keep an internet connection for the fonts and scripts loaded from CDNs.
 
-2. Open the Project: Use your preferred text editor to open the project files.
-3. Launch the Website: Open the `index.html` file in your web browser to view the website.
+## Explore the code
 
-## 🛠️ Technologies Used
-HTML5: For structuring the web pages.
-CSS3: For styling and layout.
-Bootstrap 5: For responsive design and UI components.
-JavaScript: For adding interactivity and dynamic content.
+| Area | Files |
+| --- | --- |
+| Landing page and course cards | [index.html](index.html), [courses.html](courses.html) |
+| Course syllabus and Bootstrap accordion | [single.html](single.html) |
+| Account screens | [login.html](login.html), [signup.html](signup.html) |
+| Instructor application and contact | [instructor.html](instructor.html), [contact.html](contact.html) |
+| Shared styles and interactions | [css/style.css](css/style.css), [js/main.js](js/main.js) |
 
-## 🤝 Contributing
-We welcome contributions, feature requests, and bug reports! Check out the issues page for more details on how to contribute.
+## Contributing
 
-## 💡 Support
-If you find this project helpful, please give it a ⭐️ and share your feedback!
+[Open an issue](https://github.com/manishpxl/E-Learning-Website/issues) with the page, browser, screen size and steps to reproduce the problem. For layout changes, include mobile and desktop screenshots in your pull request.
 
-## 📜 License
-This project is licensed under the MIT License. You are free to use, modify, and distribute it under the terms of the license.
+If this project helps you learn Bootstrap, a star helps other learners find it.
+
+[MIT License](LICENSE)
